@@ -25,3 +25,5 @@ A heavy cardstock
 ## Mailing
 
 You can buy really cool stamps online
+
+Calculate postage: https://m.usps.com/m/PricesCalculate
